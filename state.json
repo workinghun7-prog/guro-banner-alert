@@ -1,7 +1,15 @@
 {
   "initialized": true,
-  "checked_at": "2026-12-04T17:15:50+09:00",
+  "checked_at": "2026-12-07T20:47:05+09:00",
   "available": [
+    {
+      "number": "57",
+      "dong": "구로2동",
+      "location": "구로구청 측면(어린이집)",
+      "address": "가마산로 250",
+      "floor": "2단",
+      "status": "접수가능 (1/2)"
+    },
     {
       "number": "59",
       "dong": "구로2동",
