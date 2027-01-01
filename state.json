@@ -1,15 +1,7 @@
 {
   "initialized": true,
-  "checked_at": "2027-01-01T12:59:49+09:00",
+  "checked_at": "2027-01-01T21:36:52+09:00",
   "available": [
-    {
-      "number": "3",
-      "dong": "신도림동",
-      "location": "신도림 동아1차아파트 사거리",
-      "address": "신도림로 87",
-      "floor": "1단",
-      "status": "접수가능 (0/1)"
-    },
     {
       "number": "6",
       "dong": "구로2동",
